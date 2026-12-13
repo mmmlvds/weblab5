@@ -1,0 +1,89 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f0f3ed;
+  color: #172a22;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+main {
+  width: min(100% - 2rem, 58rem);
+  margin: 3rem auto;
+}
+
+header { margin-bottom: 1.75rem; }
+header p { margin: 0; color: #396354; font-weight: 650; }
+h1 { margin: 0.1em 0 0; font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.1; }
+h2 { margin: 0 0 1rem; font-size: 1.3rem; }
+
+.exercises {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+section {
+  min-width: 0;
+  padding: clamp(1rem, 4vw, 1.65rem);
+  border: 1px solid #d6dfd6;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+label { display: block; margin-bottom: 0.35rem; }
+
+input, button {
+  min-height: 2.75rem;
+  border: 1px solid #788d80;
+  border-radius: 0.55rem;
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+}
+
+input { width: 100%; min-width: 0; color: inherit; }
+button { border-color: #235b45; background: #235b45; color: white; cursor: pointer; }
+button:hover:not(:disabled) { background: #174432; }
+button:disabled { opacity: 0.65; cursor: default; }
+:focus-visible { outline: 3px solid #986022; outline-offset: 3px; }
+
+.count {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 3rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+#fruit-list { padding-left: 1.3rem; }
+#no-fruits { color: #50665a; }
+
+.product-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.6rem;
+}
+
+.product-card h3 { margin: 0.8rem 0 0; }
+.product-card p { margin: 0.2rem 0 0.6rem; }
+.product-card .purchase-status { margin-bottom: 0; }
+
+.form-row, #todo-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.form-row input { flex: 1 1 10rem; }
+#todo-list { padding: 0; }
+#todo-list li { padding: 0.6rem 0; border-top: 1px solid #d6dfd6; }
+#todo-list span { flex: 1 1 8rem; overflow-wrap: anywhere; }
+.delete-btn { background: #fff; color: #235b45; }
+.delete-btn:hover:not(:disabled) { background: #e7f2eb; }
+
+@media (max-width: 42rem) {
+  main { margin-top: 1.5rem; }
+  .exercises { grid-template-columns: 1fr; }
+}

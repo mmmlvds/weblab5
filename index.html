@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторная работа № 5 — JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p>Лабораторная работа № 5</p>
+      <h1>JavaScript и DOM</h1>
+    </header>
+
+    <div class="exercises">
+      <section aria-labelledby="counter-title">
+        <h2 id="counter-title">Счётчик кликов</h2>
+        <output id="click-count" class="count" aria-label="Количество кликов">0</output>
+        <button id="count-button" type="button">Нажать</button>
+      </section>
+
+      <section aria-labelledby="filter-title">
+        <h2 id="filter-title">Фильтрация списка</h2>
+        <label for="filter">Поиск по названию фрукта</label>
+        <input id="filter" type="text" placeholder="Например, яблоко">
+        <ul id="fruit-list">
+          <li>Яблоко</li>
+          <li>Банан</li>
+          <li>Апельсин</li>
+          <li>Груша</li>
+        </ul>
+        <p id="no-fruits" role="status" hidden>Совпадений нет.</p>
+      </section>
+
+      <section aria-labelledby="product-title">
+        <h2 id="product-title">Карточка товара</h2>
+        <div id="products"></div>
+      </section>
+
+      <section aria-labelledby="todo-title">
+        <h2 id="todo-title">Список задач</h2>
+        <form id="todo-form">
+          <label for="task-input">Новая задача</label>
+          <div class="form-row">
+            <input id="task-input" type="text" required>
+            <button type="submit">Добавить</button>
+          </div>
+        </form>
+        <ul id="todo-list"></ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
